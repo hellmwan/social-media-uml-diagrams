@@ -1,0 +1,20 @@
+# Visual Paradigm backup and lock files
+*.vpp.bak*
+*.bak
+*.bak_*
+*.vpp.lck
+
+# Temporary files
+*.tmp
+*.log
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vs/
+.vscode/
+.idea/
